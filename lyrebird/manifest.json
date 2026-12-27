@@ -9,14 +9,14 @@
     }
   },
   "build-commands": [
-    "CGO_ENABLED=0 go build -mod=vendor -ldflags=\"-X main.lyrebirdVersion=0.9.0\" -o obfs4proxy ./cmd/lyrebird",
+    "CGO_ENABLED=0 go build -mod=vendor -ldflags=\"-X main.lyrebirdVersion=0.10.2\" -o obfs4proxy ./cmd/lyrebird",
     "install -Dm755 obfs4proxy -t ${FLATPAK_DEST}/lyrebird/pts"
   ],
   "sources": [
     {
       "type": "archive",
-      "url": "https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/lyrebird/-/archive/0.9.0/lyrebird-0.9.0.tar.gz",
-      "sha256": "834a8855786c55bddc3a3085cc792642364ff067aad23f1b88086f456d4fd6b8"
+      "url": "https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports/lyrebird/-/archive/0.10.2/lyrebird-0.10.2.tar.gz",
+      "sha256": "d57a02f255594a6851533f87ca35cd3e9ebb1ec51496017bee27bc92cd64455a"
     },
     "go.mod.yml"
   ]
