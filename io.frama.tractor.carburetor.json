@@ -144,8 +144,8 @@
         {
           "type": "git",
           "url": "https://framagit.org/tractor/tractor.git",
-          "tag": "5.2.0",
-          "commit": "61e21aae42e75f4ede8a3e3328f6c9441b310d7e",
+          "tag": "6.0.0-beta",
+          "commit": "5aee8c52772d56d0e47f38e48f099b70b30af62c",
           "x-checker-data": {
             "type": "git"
           }
@@ -164,20 +164,12 @@
         {
           "type": "git",
           "url": "https://framagit.org/tractor/carburetor.git",
-          "tag": "5.1.1",
-          "commit": "d74e74837117545d49776e20cc2719f4f17d605f",
+          "tag": "6.0.0-beta",
+          "commit": "d62e9d675eaa8fd0098b57a707ac3db0e8da7dc1",
           "x-checker-data": {
             "type": "git",
             "is-main-source": true
           }
-        },
-        {
-          "type": "patch",
-          "path": "add-donation-link.patch"
-        },
-        {
-          "type": "patch",
-          "path": "fix-transport-type-reset.patch"
         }
       ],
       "post-install": [
