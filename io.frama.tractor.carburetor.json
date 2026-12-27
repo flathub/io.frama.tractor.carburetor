@@ -164,7 +164,7 @@
           "type": "git",
           "url": "https://framagit.org/tractor/carburetor.git",
           "tag": "6.0.0-beta",
-          "commit": "d62e9d675eaa8fd0098b57a707ac3db0e8da7dc1",
+          "commit": "291b54a9b22877eb8a3bc38529b326c1a33b22c5",
           "x-checker-data": {
             "type": "git",
             "is-main-source": true
