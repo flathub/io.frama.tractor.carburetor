@@ -1,25 +1,33 @@
-From 975e49b9cad0f1c2dd9b1de8a72a0620dfe680fd Mon Sep 17 00:00:00 2001
+From 1c3cb4280f99ef600f38b5b5be339bb2872f6280 Mon Sep 17 00:00:00 2001
 From: Danial Behzadi <dani.behzi@ubuntu.com>
-Date: Tue, 1 Oct 2024 18:09:52 +0330
+Date: Mon, 28 Dec 2026 00:21:48 +0330
 Subject: [PATCH] Change path for pluggable transports in Flatpak version.
 
 ---
- src/tractor/tractor.gschema.xml | 2 +-
- 1 file changed, 1 insertion(+), 1 deletion(-)
+ src/tractor/config.ini | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
 
-diff --git a/src/tractor/tractor.gschema.xml b/src/tractor/tractor.gschema.xml
-index 1d31c80..ef1a8f7 100644
---- a/src/tractor/tractor.gschema.xml
-+++ b/src/tractor/tractor.gschema.xml
-@@ -48,7 +48,7 @@
-       <description>Whether or not allowing external devices to use this network</description>
-     </key>
-     <key type="(sssss)" name="pluggable-transport">
--      <default>("", "", "/usr/bin/obfs4proxy", "/usr/bin/snowflake-client", "/usr/bin/conjure-client")</default>
-+      <default>("", "", "/app/pts/obfs4proxy", "/app/pts/snowflake-client", "/app/pts/conjure-client")</default>
-       <summary>Pluggable Transport Files</summary>
-       <description>path of executables for (none, vanilla, obfs, snowflake, webtunnel)</description>
-     </key>
+diff --git a/src/tractor/config.ini b/src/tractor/config.ini
+index c320cd6..e8d2fa2 100644
+--- a/src/tractor/config.ini
++++ b/src/tractor/config.ini
+@@ -2,11 +2,11 @@
+ version = 6
+ 
+ [executables]
+-conjure = /usr/bin/conjure-client
+-meek_lite = /usr/bin/meek-lite
+-obfs4 = /usr/bin/obfs4proxy
+-snowflake = /usr/bin/snowflake-client
+-webtunnel = /usr/bin/webtunnel-client
++conjure = /app/pts/conjure-client
++meek_lite = /app/pts/obfs4proxy
++obfs4 = /app/pts/obfs4proxy
++snowflake = /app/pts/snowflake-client
++webtunnel = /app/pts/obfs4proxy
+ 
+ [conjure]
+ 🔮🌳🌙🫒 = conjure 143.110.214.222:80 url=https://registration.refraction.network.global.prod.fastly.net/api front=cdn.sstatic.net
 -- 
-2.39.5
+2.53.0
 
